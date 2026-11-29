@@ -8,17 +8,6 @@ X-APPLE-LANGUAGE:en
 X-APPLE-REGION:GB
 
 BEGIN:VEVENT
-UID:game-gta6@icalshare-hub
-SUMMARY:Grand Theft Auto VI
-DTSTART;VALUE=DATE:20261119
-DTEND;VALUE=DATE:20261120
-DESCRIPTION:Platforms: PlayStation 5\, Xbox Series X/S. Confirmed release date currently listed for November 19\, 2026.
-LOCATION:United Kingdom
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-
-BEGIN:VEVENT
 UID:game-prince-persia-sands-time-remake@icalshare-hub
 SUMMARY:Prince of Persia: The Sands of Time Remake
 DTSTART;VALUE=DATE:20261231
